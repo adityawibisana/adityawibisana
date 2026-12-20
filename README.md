@@ -45,6 +45,9 @@ And here are the key technologies that I have worked with (including but not lim
 * Azure Pipelines
 * Github Actions
 
+My latest app:
+* [Zepp Remote Camera](https://zepp-remote-camera.pages.dev/): use an Amazfit or Zepp OS watch as a camera remote for an Android phone.
+
 To find more about me, please visit more on:
 - [Linkedin](https://www.linkedin.com/in/aditya-wibisana)
 - [Medium](https://medium.com/@aditya.wibisana)
